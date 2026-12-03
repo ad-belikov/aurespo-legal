@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Aurespo</title>
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0B0E14; color: #E5E7EB; line-height: 1.65; }
+    .container { max-width: 760px; margin: 0 auto; padding: 40px 20px; }
+    h1 { color: #CCFF00; font-size: 28px; }
+    h2 { color: #FFFFFF; font-size: 19px; margin-top: 28px; }
+    a { color: #CCFF00; }
+    .back { display: inline-block; margin-bottom: 20px; text-decoration: none; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a class="back" href="index.html">← Back to Home</a>
+    <h1>Privacy Policy for Aurespo</h1>
+    <p><strong>Effective Date:</strong> December 3, 2026</p>
+
+    <h2>1. Overview & Zero-Telemetry Architecture</h2>
+    <p>This Privacy Policy explains how <strong>Aurespo</strong> ("the App"), developed by Aleksandr Belikov ("Developer"), handles user information.</p>
+    <p>Aurespo is built on strict <strong>Offline-First and Zero-Telemetry</strong> principles: the App requires no account registration, collects no personal data on external Developer servers, and integrates zero third-party advertising or analytics SDKs.</p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>All data remains exclusively on your smartphone inside local SQLite storage and system preferences:</p>
+    <ul>
+      <li><strong>Athlete Profile Metrics:</strong> optional display name, gender, birth year, height, weight, maximum/resting heart rate, and Functional Threshold Power (FTP). Used solely on-device to calculate Karvonen heart rate zones, Coggan power zones, and energy expenditure.</li>
+      <li><strong>Workout Telemetry:</strong> heart rate (BPM), power (Watts), speed, pace, distance, cadence/stroke rate, and session timestamps.</li>
+      <li><strong>Bluetooth Hardware Identifiers:</strong> MAC addresses and advertised names of paired heart rate straps and cardio machines for quick reconnection.</li>
+    </ul>
+
+    <h2>3. Device Permissions</h2>
+    <ul>
+      <li><strong>Bluetooth (BLE):</strong> used strictly to discover and stream real-time telemetry from fitness equipment and heart rate monitors.</li>
+      <li><strong>Location (Android):</strong> required by Android OS permissions to perform Bluetooth Low Energy scanning. GPS coordinates are never recorded, stored, or transmitted.</li>
+      <li><strong>Camera:</strong> used solely when scanning QR codes on gym equipment. No images or video frames are saved.</li>
+      <li><strong>Internet Access:</strong> used only when you voluntarily stream background YouTube videos or choose to send a diagnostic crash report via your email client.</li>
+    </ul>
+
+    <h2>4. Exports & Diagnostic Logs</h2>
+    <p>You may export your workouts into <code>.aurespo</code>, <code>FIT</code>, <code>TCX</code>, <code>JSON</code>, <code>CSV</code>, or <code>PNG</code> formats. Exported files are shared solely at your discretion via the native OS share sheet.</p>
+    <p>If an unexpected error occurs, the App may prompt you to email a diagnostic log to the Developer. These logs contain only device model, OS version, and stack traces—never personal biometrics or workout history.</p>
+
+    <h2>5. Data Deletion</h2>
+    <p>You retain full ownership of your data and can delete individual sessions, wipe archives, or uninstall the App at any time to permanently erase all local records.</p>
+
+    <h2>6. Contact</h2>
+    <p>If you have any questions regarding privacy, contact: <a href="mailto:adbelikov@gmail.com">adbelikov@gmail.com</a>.</p>
+  </div>
+</body>
+</html>
