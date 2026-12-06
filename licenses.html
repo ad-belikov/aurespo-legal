@@ -1,1 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Source Licenses — Aurespo</title>
+  <style>
+    :root { --bg: #0b0e14; --card: #161b26; --text: #f3f4f6; --muted: #8a94a6; --accent: #ccff00; --border: #2a3346; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #f6f8fa; --card: #ffffff; --text: #1a1c1e; --muted: #64748b; --accent: #007a99; --border: #d5dde6; }
+    }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; max-width: 820px; margin: 0 auto; padding: 24px 16px 48px; }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    h1 { font-size: 1.75rem; margin: 16px 0 8px; }
+    h2 { font-size: 1.2rem; margin: 28px 0 12px; color: var(--accent); }
+    p.meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
+    table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; border: 1px solid var(--border); font-size: 0.92rem; }
+    th, td { padding: 10px 14px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+    tr:last-child td { border-bottom: none; }
+    pre { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; white-space: pre-wrap; font-size: 0.82rem; color: var(--muted); overflow-x: auto; }
+    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <p><a href="index.html">← На главную / Back</a></p>
+  <h1>Open Source Licenses / Лицензии открытого ПО</h1>
+  <p class="meta">Aurespo incorporates the following third-party open-source packages:</p>
 
+  <table>
+    <thead>
+      <tr><th>Package / Модуль</th><th>License</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Flutter SDK &amp; Engine (Google)</td><td><a href="#bsd3">BSD-3-Clause</a></td></tr>
+      <tr><td>flutter_blue_plus</td><td><a href="#bsd3">BSD-3-Clause</a></td></tr>
+      <tr><td>flutter_riverpod</td><td><a href="#mit">MIT</a></td></tr>
+      <tr><td>get_it</td><td><a href="#mit">MIT</a></td></tr>
+      <tr><td>sqflite / sqflite_common_ffi</td><td><a href="#bsd2">BSD-2-Clause</a></td></tr>
+      <tr><td>shared_preferences / path_provider / url_launcher / package_info_plus / video_player</td><td><a href="#bsd3">BSD-3-Clause</a></td></tr>
+      <tr><td>flutter_foreground_task</td><td><a href="#mit">MIT</a></td></tr>
+      <tr><td>mobile_scanner</td><td><a href="#bsd3">BSD-3-Clause</a></td></tr>
+      <tr><td>wakelock_plus / share_plus</td><td><a href="#bsd3">BSD-3-Clause</a></td></tr>
+      <tr><td>permission_handler</td><td><a href="#mit">MIT</a></td></tr>
+      <tr><td>rxdart / equatable / file_picker / qr_flutter</td><td><a href="#mit">MIT / BSD-3</a></td></tr>
+      <tr><td>intl / path / typed_data / meta / crypto / cupertino_icons</td><td><a href="#bsd3">BSD-3-Clause</a></td></tr>
+      <tr><td>google_fonts / youtube_player_flutter</td><td><a href="#apache2">Apache-2.0</a></td></tr>
+    </tbody>
+  </table>
+  <h2 id="bsd3">BSD 3-Clause License</h2>
+  <pre>Copyright (c) The Flutter Authors &amp; Respective Package Contributors. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+
+  <h2 id="bsd2">BSD 2-Clause License</h2>
+  <pre>Copyright (c) Respective Package Authors (Tekartik / sqflite). All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+
+  <h2 id="mit">MIT License</h2>
+  <pre>Copyright (c) Respective Package Authors (Remi Rousselet, Thomas Burkhart, Baseflow, et al.)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</pre>
+  <h2 id="apache2">Apache License, Version 2.0</h2>
+  <pre>Copyright (c) Respective Package Authors (Google Fonts, YouTube Player Flutter).
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://apache.org
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.</pre>
+
+  <footer>
+    © 2026 Aurespo · Andre Belikov. All rights reserved. · <a href="mailto:adbelikov@gmail.com">adbelikov@gmail.com</a>
+  </footer>
+</body>
+</html>
